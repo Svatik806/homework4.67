@@ -1,0 +1,36 @@
+body{
+    background-color: rgb(216, 210, 210);
+    padding: 20px;
+}
+.controls{
+    margin-bottom: 10px;
+}
+input{
+    width: 300px;
+    padding: 8px;
+    font-size: 16px;
+}
+button{
+    cursor: pointer;
+    font-size: 14px;
+    padding: 8px 12px;
+    margin-left: 5px;
+}
+#count{
+    margin-top: 10px;
+    font-weight: bold;
+}
+#movies{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+}
+.movie{
+    background-color: white;
+    padding: 10px;
+    border: 1px solid black;
+}
+.movie img{
+    width: 100%;
+}
